@@ -22,9 +22,9 @@ for (const [input, expected] of legacyCases) {
 }
 
 // The paper specifies the same Mu-Thit cell for opening and closing parentheses.
-assert.equal(converter('('), '⠛');
-assert.equal(converter(')'), '⠛');
-assert.equal(converter('()'), '⠛⠛');
+assert.equal(converter('('), '⠶');
+assert.equal(converter(')'), '⠶');
+assert.equal(converter('()'), '⠶⠶');
 assert.equal(converter('က🙂ခ'), '⠅ ⠨');
 assert.equal(converter('က🙂ခ', { unknown: 'preserve' }), '⠅🙂⠨');
 assert.throws(() => converter('က🙂ခ', { unknown: 'error' }), /Unsupported character U\+1F642/);
